@@ -1,2 +1,2 @@
-# sift32
-sift32 is a boost assist for bee swarm simulator
+# sift3
+sift3 is a boost assist for bee swarm simulator
