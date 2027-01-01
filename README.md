@@ -66,12 +66,12 @@ Come by if you have questions, suggestions, need help getting something to work,
 
 ## How to Contribute
 
-You don't need access to the source code to help improve Sift3.
+You don't need source code to help improve Sift3.
 
-- Found something that doesn't work? Report it.
-- Think something could work better? Suggest it.
-- Think a particular part of the interface looks terrible? Tell me.
-- Want to help test upcoming releases? Join the Discord.
+- Report Bugs
+- Suggest Improvments
+- Provide Feedback
+- Test Releases
 
 Feedback can be submitted through [GitHub Issues](../../issues) or the [Discord server](https://discord.gg/S37v55d8CA).
 
