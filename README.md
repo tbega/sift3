@@ -4,7 +4,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/S37v55d8CA)
 [![Issues](https://img.shields.io/badge/GitHub-Issues-24292f?style=flat-square&logo=github&logoColor=white)](../../issues)
 
-:3 Hi there!
+Hi there!
 
 Sift3 is an alternative to KairosMacro that aims to be a little more useful, customizable, and visually appealing. *ahem (as in, not ai slop)*
 
